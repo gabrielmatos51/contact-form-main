@@ -1,0 +1,2 @@
+@import url(global.css);
+@import url(portable.css) screen and ((max-width: 768px));

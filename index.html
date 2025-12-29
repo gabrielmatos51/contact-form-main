@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <link rel="stylesheet" href="./src/index.css">
+  <title>Frontend Mentor | Contact form</title>
+
+</head>
+<body>
+<main class="ctnFlex">
+  <h1 class="">Contact Us</h1>
+  <form action="/">
+    
+    <div  class=" ctnFlex ctnGrid1" >
+      <label for="firstName" class="labelLegend"> First Name  <strong>*</strong></label>
+      <input type="text" name="firstName" id="firstName" class="stlInp">
+      <span class="ctnModal">This field is required</span>
+    </div>
+
+    <div class="ctnFlex ctnGrid2" >
+      <label for="lastName" class="labelLegend">Last Name  <strong>*</strong></label>
+      <input type="text" name="lastName" id="lastName" class="stlInp">
+      <span class="ctnModal">This field is required</span>
+    </div>
+    
+    <div class="ctnFlex ctnGrid3">
+      <label for="emailAddress" class="labelLegend">Email Address <strong>*</strong></label>
+      <input type="email" id="emailAddress" class="stlInp">
+      <span class="ctnModal">Please enter a valid email address</span>
+     <span class="ctnModal">This field is required</span>
+    </div>
+   
+    
+    <fieldset class="ctnField ctnGrid3">
+      <legend class="">Query Type <strong>*</strong></legend> 
+      <div class="ctnLine">
+        <div class="ctnType stlInp">
+
+          <input type="radio" id="queryType" name="Query">
+          <label for="queryType">General Enquiry</label>
+
+        </div>
+      
+          <div class="ctnType stlInp" >
+          <input type="radio" id="supportRequest" name="Query" >
+         <label for="supportRequest" >Support Request</label>
+        
+        </div>
+      </div>
+      <span class="ctnModal">Please select a query type</span>
+      
+    </fieldset>
+   
+    <div class="ctnFlex ctnGrid3 labelLegend" id="ctnMsga">
+      <label for="msga" class="labelLegend">Message <strong>*</strong></label>
+      <textarea name="msga" id="msga" class="stlInp"></textarea>
+      <span class="ctnModal">This field is required</span>
+    </div>
+    
+    
+
+    <div id="dCheckbox" class="ctnGrid3 labelLegend check" >
+      <input type="checkbox" id="consent">
+      <label for="consent" class="#">I consent to being contacted by the team   <strong>*</strong></label>
+
+     <span class="ctnModal"> To submit this form, please consent to being contacted</span>
+    </div> 
+    <button type="submit" class="ctnGrid3">Submit</button>
+   
+  </form>
+  
+  <div > 
+    <h4 class="ctnModal">Message Sent!</h4>
+      <span class="ctnModal">
+      Thanks for completing the form. We'll be in touch soon!
+      </span>
+    </div>
+
+  
+</main>
+  
+</body>
+</html>
